@@ -1,0 +1,216 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: black;
+      background-color: white;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      font-family: Georgia, serif;
+    }
+
+    a {
+      color: black;
+    }
+
+    /* menu */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 60px;
+      background-color: white;
+      border-bottom: 1px solid #cccccc;
+      position: sticky;
+      top: 0;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+    }
+
+    /* en-tête */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 60px;
+      background-color: #e0cc93;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background-color: #f1dda8;
+      text-align: center;
+      line-height: 120px;
+      font-size: 40px;
+      font-family: Georgia, serif;
+      font-weight: bold;
+    }
+
+    .bouton {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #f1dda8;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    /* deux colonnes */
+    .cadre {
+      padding: 30px 60px;
+    }
+
+    .deux {
+      display: flex;
+      gap: 50px;
+      align-items: flex-start;
+    }
+
+    .deux > * {
+      flex: 1;
+    }
+
+    /* compétences */
+    #competences ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    #competences li {
+      display: inline-block;
+      background-color: #e0cc93;
+      padding: 6px 12px;
+      margin: 0 8px 10px 0;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    /* formation et expérience */
+    .liste {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .liste li {
+      margin-bottom: 14px;
+    }
+
+    .liste ul {
+      list-style: disc;
+      padding-left: 20px;
+      margin: 6px 0 0 0;
+    }
+
+    .liste ul li {
+      margin-bottom: 2px;
+    }
+
+    /* projets */
+    #projets {
+      background-color: #f4f5f9;
+    }
+
+    .grille {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+    }
+
+    .projet {
+      background-color: white;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+    }
+
+    .projet h3 {
+      background-color: #e0cc93;
+      margin: 0;
+      padding: 25px 15px;
+      text-align: center;
+      font-family: Georgia, serif;
+    }
+
+    .projet div {
+      padding: 15px;
+    }
+
+    /* contact */
+    #contact {
+      background-color: #e0cc93;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid black;
+      border-radius: 4px;
+    }
+
+    button {
+      margin-top: 15px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* tablette : 2 colonnes */
+    @media (max-width: 900px) {
+      .grille {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* téléphone : 1 colonne */
+    @media (max-width: 600px) {
+      .grille {
+        grid-template-columns: 1fr;
+      }
+      .deux {
+        flex-direction: column;
+        gap: 0;
+      }
+      .deux > * {
+        width: 100%;
+      }
+      nav {
+        flex-direction: column;
+        padding: 15px 20px;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+      header {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 30px 20px;
+      }
+      .cadre {
+        padding: 20px;
+      }
+    }

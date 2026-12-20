@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prénom Nom – CV en ligne</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <strong>Oumaima koulal</strong>
+  <ul>
+    <li><a href="#accueil">Accueil</a></li>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#parcours">Parcours</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header id="accueil">
+  <div>
+    <h1>Oumaima koulal</h1>
+    <p>Étudiante en génie biomédical · Dakhla</p>
+    <a class="bouton" href="documents/cv.pdf" download="cv.pdf">Télécharger mon CV ↓</a>
+  </div>
+  <div class="avatar">OK</div>
+</header>
+
+<main>
+
+  <div class="cadre deux">
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Étudiante en 2ème année du cycle ingénieur en Génie Biomédical à l’Université Mohammed VI des Sciences de la Santé (UM6SS).</p>
+      <p>Intéressée par les équipements biomédicaux, les technologies médicales et la maintenance des dispositifs médicaux.</p>
+      <p>Je recherche un stage de Projet de Fin d’Études (PFE) en génie biomédical, pour mettre en pratique mes connaissances et développer mes compétences.</p>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul>
+        <li><strong>Équipements biomédicaux</strong> · connaissance des équipements et dispositifs</li>
+        <li><strong>Maintenance</strong> · notions de maintenance des équipements médicaux</li>
+        <li><strong>Programmation</strong> · C, Java</li>
+        <li><strong>Informatique et réseaux</strong> · maîtrise des bases</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="cadre deux" id="parcours">
+    <section>
+      <h2>Formation</h2>
+      <ul class="liste">
+        <li><strong>2025 – En cours · Cycle ingénieur en Génie Biomédical</strong><br>Université Mohammed VI des Sciences de la Santé (UM6SS)</li>
+        <li><strong>2023 – 2025 · DUT en Génie Informatique</strong><br>École Supérieure de Technologie (EST), Dakhla</li>
+        <li><strong>2023 · Baccalauréat en Sciences Physiques</strong></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Expérience professionnelle</h2>
+      <ul class="liste">
+        <li><strong>Stage de fin d’études – 2 mois</strong><br>Direction Provinciale du Ministère de l’Éducation Nationale
+          <ul>
+            <li>Développement d’une application web pour l’organisation et la gestion des réunions.</li>
+          </ul>
+        </li>
+        <li><strong>Stage d’observation – 1 mois</strong><br>Hôpital Hassan II – Dakhla
+          <ul>
+            <li>Découverte de l’environnement hospitalier et des différents services.</li>
+            <li>Observation des équipements et dispositifs médicaux.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <section id="projets">
+    <div class="cadre">
+      <h2>Mes projets</h2>
+      <div class="grille">
+
+        <article class="projet">
+          <h3>Voix et Parkinson</h3>
+          <div>
+            <h4>Détection de pathologies vocales</h4>
+            <p><strong>Objectif :</strong> détecter des pathologies de la voix, comme la maladie de Parkinson et la dysphonie.</p>
+            <p><strong>Contribution :</strong> réalisation du projet sous MATLAB.</p>
+            <p><strong>Résultat :</strong> un outil de détection à partir de la voix.</p>
+            <p><strong>Outils :</strong> MATLAB</p>
+          </div>
+        </article>
+
+        <article class="projet">
+          <h3>TrafficFlow</h3>
+          <div>
+            <h4>Application web</h4>
+            <p><strong>Objectif :</strong> permettre à un utilisateur sans connaissances techniques de prétraiter des données et d’obtenir des prédictions.</p>
+            <p><strong>Contribution :</strong> conception de l’interface.</p>
+            <p><strong>Résultat :</strong> une expérience fluide qui simplifie les tâches complexes.</p>
+            <p><strong>Outils :</strong> HTML, CSS, JavaScript, Flask (Python)</p>
+          </div>
+        </article>
+
+        <article class="projet">
+          <h3>Incubateur néonatal</h3>
+          <div>
+            <h4>Contrôle de température</h4>
+            <p><strong>Objectif :</strong> réguler la température d’un incubateur pour nourrissons prématurés.</p>
+            <p><strong>Contribution :</strong> modèle thermique du système et régulateur PID réglé avec MATLAB.</p>
+            <p><strong>Résultat :</strong> température stable à 37 °C, avec un dépassement très faible.</p>
+            <p><strong>Outils :</strong> MATLAB</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="cadre deux">
+      <div>
+        <h2>Contact</h2>
+<p><a href="https://mail.google.com/mail/?view=cm&to=koulalomayma@gmail.com" target="_blank">koulalomayma@gmail.com ↗</a></p>
+        <p>
+          <a href="https://github.com/OumaimaKoulal" target="_blank">GitHub ↗</a>
+          &nbsp;&nbsp;
+          <a href="https://www.linkedin.com/in/oumaima-koulal-826804457/" target="_blank">LinkedIn ↗</a>
+        </p>
+      </div>
+
+      <form action="#" method="post">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit" class="bouton">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+
+
+</body>
+</html>
